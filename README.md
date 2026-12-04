@@ -1,1 +1,1 @@
-# GAKUTOKU-SHIZUOKA-
+# index.html
